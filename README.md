@@ -14,7 +14,7 @@ Antes da faculdade, passei um ano em atendimento em ambiente de alta demanda, us
 
 ## Habilidades
 
-| Área | Tecnologias e conceitos |
+| Área |Tec/Conceitos|
 |---|---|
 | **Linguagens** | Python, SQL |
 | **Fundamentos** | Lógica de programação, algoritmos, fluxogramas, tratamento de exceções, estruturas de dados |
