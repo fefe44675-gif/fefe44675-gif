@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="banner.png" alt="Felipe de Almeida Silva, Engenharia de Software, UMC, Python, SQL e Banco de Dados" width="100%">
-</p>
+<img width="2400" height="630" alt="banner" src="https://github.com/user-attachments/assets/7a99ee2e-ae83-4009-9a0e-4f7d36ef158c" />
 
 Ferraz de Vasconcelos, SP
 
