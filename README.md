@@ -18,7 +18,7 @@ Antes da faculdade, passei um ano em atendimento em ambiente de alta demanda, us
 |---|---|
 | **Linguagens** | Python, SQL |
 | **Fundamentos** | Lógica de programação, algoritmos, fluxogramas, tratamento de exceções, estruturas de dados |
-| **Banco de dados** | PostgreSQL, modelagem MER/DER, modelo lógico, views, índices, transações, consultas com JOIN |
+| **Banco de dados** | PostgreSQL, MySQL|
 | **Redes e sistemas** | Modelo OSI, topologias de rede, domínios, conceitos de sistemas operacionais |
 | **Engenharia de software** | Levantamento e análise de requisitos, metodologias de desenvolvimento, trabalho em grupo |
 | **Ferramentas** | Git, GitHub, Microsoft Office |
